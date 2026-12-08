@@ -110,9 +110,9 @@
 <!-- Enlarged 4-Image 2x2 Gallery -->
       <div class="p-6 sm:p-8 bg-slate-50/70 border-b border-slate-100">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <figure class="bg-white rounded-lg border border-slate-200 overflow-hidden flex flex-col shadow-xs">
-            <button type="button" onclick="openLightbox('images/IMG_1775.jpeg', 'Figure 1: Physical Breadboard Prototype — ESP32 wired to PIR motion sensor, status LED, and piezo buzzer.')" class="group relative w-full h-56 sm:h-64 bg-slate-950 overflow-hidden focus:outline-none cursor-zoom-in">
-              <img src="images/IMG_1775.jpeg" alt="ESP32 Pomodoro Timer Breadboard Prototype" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+<figure class="bg-white rounded-lg border border-slate-200 overflow-hidden flex flex-col shadow-xs">
+            <button type="button" onclick="openLightbox('images/IMG_1775.jpeg', 'Figure 1: Physical Breadboard Prototype — ESP32 wired to PIR motion sensor, status LED, and piezo buzzer.')" class="group relative w-full h-56 sm:h-64 bg-white overflow-hidden focus:outline-none cursor-zoom-in">
+              <img src="images/IMG_1775.jpeg" alt="ESP32 Pomodoro Timer Breadboard Prototype" class="w-full h-full object-contain p-2 group-hover:scale-[1.03] transition-transform" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
               <div class="hidden w-full h-full items-center justify-center text-xs font-mono text-slate-400 p-4 text-center">
                 images/IMG_1775.jpeg
               </div>
@@ -124,7 +124,6 @@
               <strong class="text-slate-800">Figure 1:</strong> Physical Breadboard Prototype — ESP32 wired to PIR motion sensor, status LED, and piezo buzzer prior to PCB layout.
             </figcaption>
           </figure>
-
           <figure class="bg-white rounded-lg border border-slate-200 overflow-hidden flex flex-col shadow-xs">
             <button type="button" onclick="openLightbox('images/Pomodoro_Timer_Schematic.png', 'Figure 2: KiCad Electrical Schematic utilizing net labels (PIR_SIG, LED_CTRL, BUZ_CTRL) and power flags (ERC Verified: 0 Errors).')" class="group relative w-full h-56 sm:h-64 bg-white overflow-hidden focus:outline-none cursor-zoom-in">
               <img src="images/Pomodoro_Timer_Schematic.png" alt="KiCad Electrical Schematic" class="w-full h-full object-contain p-2 group-hover:scale-[1.03] transition-transform" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
