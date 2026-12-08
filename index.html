@@ -107,19 +107,26 @@
         </h2>
       </div>
 
-      <!-- Enlarged 3-Image Gallery -->
-      <figure class="group cursor-pointer bg-slate-900/60 border border-slate-800 rounded-xl overflow-hidden hover:border-sky-500/50 transition" onclick="openLightbox('Breadboard_Prototype.jpg', 'Figure 1: Physical Breadboard Prototype — ESP32 wired to PIR motion sensor, status LED, and piezo buzzer.')">
-  <div class="aspect-video bg-slate-950 overflow-hidden flex items-center justify-center">
-    <img src="IMG_1775.png" alt="ESP32 Pomodoro Timer Breadboard Prototype" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
-  </div>
-  <figcaption class="p-4 text-xs text-slate-400 border-t border-slate-800/80">
-    <strong class="text-slate-200">Figure 1: Bench Prototype.</strong> Physical circuit validation with ESP32, PIR sensor, LED, and buzzer prior to PCB layout.
-  </figcaption>
-</figure>
+     <!-- Enlarged 4-Image 2x2 Gallery -->
       <div class="p-6 sm:p-8 bg-slate-50/70 border-b border-slate-100">
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
           <figure class="bg-white rounded-lg border border-slate-200 overflow-hidden flex flex-col shadow-xs">
-            <button type="button" onclick="openLightbox('images/Pomodoro_Timer_Schematic.png', 'Figure 1: KiCad Electrical Schematic utilizing net labels (PIR_SIG, LED_CTRL, BUZ_CTRL) and power flags (ERC Verified: 0 Errors).')" class="group relative w-full h-56 sm:h-64 bg-white overflow-hidden focus:outline-none cursor-zoom-in">
+            <button type="button" onclick="openLightbox('IMG_1775.png', 'Figure 1: Physical Breadboard Prototype — ESP32 wired to PIR motion sensor, status LED, and piezo buzzer.')" class="group relative w-full h-56 sm:h-64 bg-slate-950 overflow-hidden focus:outline-none cursor-zoom-in">
+              <img src="IMG_1775.png" alt="ESP32 Pomodoro Timer Breadboard Prototype" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="hidden w-full h-full items-center justify-center text-xs font-mono text-slate-400 p-4 text-center">
+                IMG_1775.png
+              </div>
+              <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-slate-900/75 text-white text-[11px] opacity-0 group-hover:opacity-100 transition-opacity">
+                Click to enlarge
+              </span>
+            </button>
+            <figcaption class="p-3.5 text-xs text-slate-600 border-t border-slate-100 bg-slate-50/40 flex-grow">
+              <strong class="text-slate-800">Figure 1:</strong> Physical Breadboard Prototype — ESP32 wired to PIR motion sensor, status LED, and piezo buzzer prior to PCB layout.
+            </figcaption>
+          </figure>
+
+          <figure class="bg-white rounded-lg border border-slate-200 overflow-hidden flex flex-col shadow-xs">
+            <button type="button" onclick="openLightbox('images/Pomodoro_Timer_Schematic.png', 'Figure 2: KiCad Electrical Schematic utilizing net labels (PIR_SIG, LED_CTRL, BUZ_CTRL) and power flags (ERC Verified: 0 Errors).')" class="group relative w-full h-56 sm:h-64 bg-white overflow-hidden focus:outline-none cursor-zoom-in">
               <img src="images/Pomodoro_Timer_Schematic.png" alt="KiCad Electrical Schematic" class="w-full h-full object-contain p-2 group-hover:scale-[1.03] transition-transform" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
               <div class="hidden w-full h-full items-center justify-center text-xs font-mono text-slate-400 p-4 text-center">
                 images/Pomodoro_Timer_Schematic.png
@@ -134,7 +141,7 @@
           </figure>
 
           <figure class="bg-white rounded-lg border border-slate-200 overflow-hidden flex flex-col shadow-xs">
-            <button type="button" onclick="openLightbox('images/Pomodoro_Timer_Front.png', 'Figure 2: 3D Raytraced Isometric View showing 2.54mm THT headers, axial resistor (R1), status LED (D1), piezo buzzer (BZ2), and front copper traces.')" class="group relative w-full h-56 sm:h-64 bg-white overflow-hidden focus:outline-none cursor-zoom-in">
+            <button type="button" onclick="openLightbox('images/Pomodoro_Timer_Front.png', 'Figure 3: 3D Raytraced Isometric View showing 2.54mm THT headers, axial resistor (R1), status LED (D1), piezo buzzer (BZ2), and front copper traces.')" class="group relative w-full h-56 sm:h-64 bg-white overflow-hidden focus:outline-none cursor-zoom-in">
               <img src="images/Pomodoro_Timer_Front.png" alt="3D Raytraced Isometric View" class="w-full h-full object-contain p-2 group-hover:scale-[1.03] transition-transform" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
               <div class="hidden w-full h-full items-center justify-center text-xs font-mono text-slate-400 p-4 text-center">
                 images/Pomodoro_Timer_Front.png
@@ -149,7 +156,7 @@
           </figure>
 
           <figure class="bg-white rounded-lg border border-slate-200 overflow-hidden flex flex-col shadow-xs">
-            <button type="button" onclick="openLightbox('images/Pomodoro_Timer_Back.png', 'Figure 3: Back Layer (B.Cu) showing the solid copper Ground (GND) plane pour and plated through-hole clearances.')" class="group relative w-full h-56 sm:h-64 bg-white overflow-hidden focus:outline-none cursor-zoom-in">
+            <button type="button" onclick="openLightbox('images/Pomodoro_Timer_Back.png', 'Figure 4: Back Layer (B.Cu) showing the solid copper Ground (GND) plane pour and plated through-hole clearances.')" class="group relative w-full h-56 sm:h-64 bg-white overflow-hidden focus:outline-none cursor-zoom-in">
               <img src="images/Pomodoro_Timer_Back.png" alt="Back Layer Copper Ground Plane" class="w-full h-full object-contain p-2 group-hover:scale-[1.03] transition-transform" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
               <div class="hidden w-full h-full items-center justify-center text-xs font-mono text-slate-400 p-4 text-center">
                 images/Pomodoro_Timer_Back.png
@@ -164,7 +171,7 @@
           </figure>
         </div>
       </div>
-
+      
       <!-- Details Grid (Clean Headers, No //) -->
       <div class="p-6 sm:p-8 grid grid-cols-1 md:grid-cols-3 gap-6 text-sm leading-relaxed">
         <div>
